@@ -242,16 +242,16 @@ public class JobInfo(ClassJob cj)
             31 => 12, // Machinist
             32 => 13, // Dark Knight
             33 => 14, // Astrologian
-            34 => 16, // Samurai
-            35 => 17, // Red Mage
-            36 => 18, // Blue Mage
-            37 => 19, // Gunbreaker
-            38 => 20, // Dancer
-            39 => 21, // Reaper
-            40 => 22, // Sage
-            41 => 23, // Viper
-            42 => 24, // Pictomancer
-            43 => 25, // Beastmaster
+            34 => 15, // Samurai
+            35 => 16, // Red Mage
+            36 => 17, // Blue Mage
+            37 => 18, // Gunbreaker
+            38 => 19, // Dancer
+            39 => 20, // Reaper
+            40 => 21, // Sage
+            41 => 22, // Viper
+            42 => 23, // Pictomancer
+            43 => 24, // Beastmaster
             _  => 0  // Unknown
         };
     }

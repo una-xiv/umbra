@@ -164,18 +164,27 @@ internal sealed partial class GearsetSwitcherPopup : WidgetPopup
                         node.Style.UldPartsId  = 3;
                         break;
                     default:
-                        node.Style.UldResource = "ui/uld/DeepDungeonScoreList";
-                        node.Style.UldPartsId  = 3;
+                        node.Style.UldResource   = null;
+                        node.Style.UldPartsId    = null;
+                        node.Style.UldPartId     = null;
+                        node.Style.ImagePath     = "ui/uld/deepdungeonclassjob_hr1.tex";
+                        node.Style.ImagePathCell = jobInfo.GetUldIcon(jobIconType);
+                        node.Style.ImagePathCols = 4;
+                        node.Style.ImagePathRows = 7;
                         break;
                 }
 
                 break;
             default:
                 node.ToggleClass("uld", false);
-                node.Style.IconId      = jobInfo.Icons[jobIconType];
-                node.Style.UldResource = null;
-                node.Style.UldPartsId  = null;
-                node.Style.UldPartId   = null;
+                node.Style.IconId        = jobInfo.Icons[jobIconType];
+                node.Style.UldResource   = null;
+                node.Style.UldPartsId    = null;
+                node.Style.UldPartId     = null;
+                node.Style.ImagePath     = null;
+                node.Style.ImagePathCols = null;
+                node.Style.ImagePathRows = null;
+                node.Style.ImagePathCell = null;
                 break;
         }
     }
