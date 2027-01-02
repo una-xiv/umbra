@@ -81,7 +81,7 @@ internal sealed partial class GearsetSwitcherWidget(
                         SetUldIcon(job.GetUldIcon(type), "ui/uld/WKSScoreList", 3);
                         break;
                     default:
-                        SetUldIcon(job.GetUldIcon(type), "ui/uld/DeepDungeonScoreList", 3);
+                        SetGridTextureIcon("ui/uld/deepdungeonclassjob_hr1.tex", job.GetUldIcon(type), 4, 7);
                         break;
                 }
 

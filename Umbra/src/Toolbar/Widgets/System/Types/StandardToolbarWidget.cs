@@ -270,12 +270,16 @@ public abstract class StandardToolbarWidget(
 
     protected void SetGameIconId(uint iconId)
     {
-        IconNode.NodeValue            = default;
-        IconNode.Style.IconId         = iconId;
-        IconNode.Style.BitmapFontIcon = null;
-        IconNode.Style.UldPartId      = null;
-        IconNode.Style.UldPartsId     = null;
-        IconNode.Style.UldResource    = null;
+        IconNode.NodeValue             = default;
+        IconNode.Style.IconId          = iconId;
+        IconNode.Style.BitmapFontIcon  = null;
+        IconNode.Style.UldPartId       = null;
+        IconNode.Style.UldPartsId      = null;
+        IconNode.Style.UldResource     = null;
+        IconNode.Style.ImagePath       = null;
+        IconNode.Style.ImagePathCols   = null;
+        IconNode.Style.ImagePathRows   = null;
+        IconNode.Style.ImagePathCell   = null;
 
         IconNode.ToggleClass("fa-icon", false);
         IconNode.ToggleClass("glyph-icon", false);
@@ -285,12 +289,16 @@ public abstract class StandardToolbarWidget(
 
     protected void SetFontAwesomeIcon(FontAwesomeIcon icon)
     {
-        IconNode.NodeValue            = icon.ToIconString();
-        IconNode.Style.IconId         = null;
-        IconNode.Style.BitmapFontIcon = null;
-        IconNode.Style.UldPartId      = null;
-        IconNode.Style.UldPartsId     = null;
-        IconNode.Style.UldResource    = null;
+        IconNode.NodeValue             = icon.ToIconString();
+        IconNode.Style.IconId          = null;
+        IconNode.Style.BitmapFontIcon  = null;
+        IconNode.Style.UldPartId       = null;
+        IconNode.Style.UldPartsId      = null;
+        IconNode.Style.UldResource     = null;
+        IconNode.Style.ImagePath       = null;
+        IconNode.Style.ImagePathCols   = null;
+        IconNode.Style.ImagePathRows   = null;
+        IconNode.Style.ImagePathCell   = null;
 
         IconNode.ToggleClass("fa-icon", true);
         IconNode.ToggleClass("glyph-icon", false);
@@ -300,12 +308,16 @@ public abstract class StandardToolbarWidget(
 
     protected void SetGameGlyphIcon(SeIconChar iconChar)
     {
-        IconNode.NodeValue            = iconChar.ToIconString();
-        IconNode.Style.IconId         = null;
-        IconNode.Style.BitmapFontIcon = null;
-        IconNode.Style.UldPartId      = null;
-        IconNode.Style.UldPartsId     = null;
-        IconNode.Style.UldResource    = null;
+        IconNode.NodeValue             = iconChar.ToIconString();
+        IconNode.Style.IconId          = null;
+        IconNode.Style.BitmapFontIcon  = null;
+        IconNode.Style.UldPartId       = null;
+        IconNode.Style.UldPartsId      = null;
+        IconNode.Style.UldResource     = null;
+        IconNode.Style.ImagePath       = null;
+        IconNode.Style.ImagePathCols   = null;
+        IconNode.Style.ImagePathRows   = null;
+        IconNode.Style.ImagePathCell   = null;
 
         IconNode.ToggleClass("fa-icon", false);
         IconNode.ToggleClass("glyph-icon", true);
@@ -315,12 +327,16 @@ public abstract class StandardToolbarWidget(
 
     protected void SetGfdIcon(BitmapFontIcon icon)
     {
-        IconNode.NodeValue            = "";
-        IconNode.Style.IconId         = null;
-        IconNode.Style.BitmapFontIcon = icon;
-        IconNode.Style.UldPartId      = null;
-        IconNode.Style.UldPartsId     = null;
-        IconNode.Style.UldResource    = null;
+        IconNode.NodeValue             = "";
+        IconNode.Style.IconId          = null;
+        IconNode.Style.BitmapFontIcon  = icon;
+        IconNode.Style.UldPartId       = null;
+        IconNode.Style.UldPartsId      = null;
+        IconNode.Style.UldResource     = null;
+        IconNode.Style.ImagePath       = null;
+        IconNode.Style.ImagePathCols   = null;
+        IconNode.Style.ImagePathRows   = null;
+        IconNode.Style.ImagePathCell   = null;
 
         IconNode.ToggleClass("fa-icon", false);
         IconNode.ToggleClass("glyph-icon", false);
@@ -330,12 +346,35 @@ public abstract class StandardToolbarWidget(
 
     protected void SetUldIcon(int uldPartId, string uldResource, int uldPartsId)
     {
-        IconNode.NodeValue            = default;
-        IconNode.Style.IconId         = null;
-        IconNode.Style.BitmapFontIcon = null;
-        IconNode.Style.UldPartId      = uldPartId;
-        IconNode.Style.UldResource    = uldResource;
-        IconNode.Style.UldPartsId     = uldPartsId;
+        IconNode.NodeValue             = default;
+        IconNode.Style.IconId          = null;
+        IconNode.Style.BitmapFontIcon  = null;
+        IconNode.Style.UldPartId       = uldPartId;
+        IconNode.Style.UldResource     = uldResource;
+        IconNode.Style.UldPartsId      = uldPartsId;
+        IconNode.Style.ImagePath       = null;
+        IconNode.Style.ImagePathCols   = null;
+        IconNode.Style.ImagePathRows   = null;
+        IconNode.Style.ImagePathCell   = null;
+
+        IconNode.ToggleClass("fa-icon", false);
+        IconNode.ToggleClass("glyph-icon", false);
+        IconNode.ToggleClass("game-icon", true);
+        IconNode.ToggleClass("uld", true);
+    }
+
+    protected void SetGridTextureIcon(string imagePath, int cell, int cols, int rows)
+    {
+        IconNode.NodeValue             = default;
+        IconNode.Style.IconId          = null;
+        IconNode.Style.BitmapFontIcon  = null;
+        IconNode.Style.UldPartId       = null;
+        IconNode.Style.UldResource     = null;
+        IconNode.Style.UldPartsId      = null;
+        IconNode.Style.ImagePath       = imagePath;
+        IconNode.Style.ImagePathCols   = cols > 0 ? cols : null;
+        IconNode.Style.ImagePathRows   = rows > 0 ? rows : null;
+        IconNode.Style.ImagePathCell   = cols > 0 && rows > 0 ? cell : null;
 
         IconNode.ToggleClass("fa-icon", false);
         IconNode.ToggleClass("glyph-icon", false);
@@ -345,12 +384,16 @@ public abstract class StandardToolbarWidget(
 
     protected void ClearIcon()
     {
-        IconNode.NodeValue            = default;
-        IconNode.Style.IconId         = null;
-        IconNode.Style.BitmapFontIcon = null;
-        IconNode.Style.UldPartId      = null;
-        IconNode.Style.UldResource    = null;
-        IconNode.Style.UldPartsId     = null;
+        IconNode.NodeValue             = default;
+        IconNode.Style.IconId          = null;
+        IconNode.Style.BitmapFontIcon  = null;
+        IconNode.Style.UldPartId       = null;
+        IconNode.Style.UldResource     = null;
+        IconNode.Style.UldPartsId      = null;
+        IconNode.Style.ImagePath       = null;
+        IconNode.Style.ImagePathCols   = null;
+        IconNode.Style.ImagePathRows   = null;
+        IconNode.Style.ImagePathCell   = null;
         IconNode.ToggleClass("fa-icon", false);
         IconNode.ToggleClass("glyph-icon", false);
         IconNode.ToggleClass("game-icon", false);
@@ -444,7 +487,8 @@ public abstract class StandardToolbarWidget(
 
     private bool HasIconAndText() => HasIcon() && HasText();
 
-    private bool HasUldIcon() => IconNode.Style.UldPartId != null && IconNode.Style.UldPartsId != null && IconNode.Style.UldResource != null;
+    private bool HasUldIcon() => (IconNode.Style.UldPartId != null && IconNode.Style.UldPartsId != null && IconNode.Style.UldResource != null)
+                               || IconNode.Style.ImagePath != null;
 
     private bool HasMainText() =>
         (IsSingleLabelFeature() && !SingleLabelTextNode.NodeValue.IsEmpty) ||
